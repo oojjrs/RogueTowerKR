@@ -1,0 +1,256 @@
+{
+  "sourceSha256": "2BE8595CCE3A43F6F258C540DBC5107389DC71892A30109E36DE5953B3B1CAFA",
+  "literals": {
+    "BattleCry..ctor": {
+      "Battle Cry!": "함성!"
+    },
+    "BuildButtonUI.Start": {
+      "g": "골드"
+    },
+    "BuildButtonUI.UpdatePriceText": {
+      "g": "골드"
+    },
+    "IncomeGenerator.GenerateIncome": {
+      "g": "골드"
+    },
+    "MonsterManager.UpdateMonsterUI": {
+      "g": "골드",
+      "% Health": "% 체력",
+      "% Armor": "% 방어구",
+      "% Shield": "% 보호막",
+      " (fortification)": " (요새화)",
+      "% Maximum Haste": "% 최대 가속",
+      "% Maximum Slow": "% 최대 감속",
+      " Move Speed": " 이동 속도",
+      " Damage": " 피해"
+    },
+    "BuildButtonUI.UpdateModifiersText": {
+      " Base Damage": " 기본 피해",
+      " Health Damage": " 체력 피해",
+      " Armor Damage": " 방어구 피해",
+      " Shield Damage": " 보호막 피해",
+      "xLvl": "×레벨",
+      " + level": " + 레벨",
+      ")% Crit": ")% 치명타 확률",
+      "% Freeze Chance": "% 빙결 확률",
+      " Range": " 사거리",
+      "\nx": "\n×",
+      "height range bonus": " 고도 사거리 보너스",
+      "% Blast Radius": "% 폭발 반경",
+      "% Slow": "% 감속",
+      "% Bleed": "% 출혈",
+      "% Burn": "% 화상",
+      "% Poison": "% 중독"
+    },
+    "BuildingManager.BuildingCheck": {
+      "Not enough gold": "골드 부족"
+    },
+    "DamageTracker.DisplayIncomeTotals": {
+      "Gold Generated\n": "골드 수입\n",
+      "g\n": "골드\n",
+      "Income Share\n": "수입 비중\n"
+    },
+    "DamageTracker.DisplayDamageTotals": {
+      "Tower Damage (total)": "타워 피해량 (누적)",
+      "Tower Damage (this level)": "타워 피해량 (이번 웨이브)",
+      "Health\n": "체력\n",
+      "Armor\n": "방어구\n",
+      "Shield\n": "보호막\n",
+      "Total\n": "합계\n",
+      "Cost\n": "비용\n",
+      "g\n": "골드\n",
+      "Dmg/g\n": "피해/골드\n"
+    },
+    "DOTUpgradeCard.Upgrade": {
+      "\nEv": "\n출혈 치명타",
+      "\nSC ": "\n화상 가속 ",
+      "\nCC": "\n중독 감속"
+    },
+    "Enemy.AddHaste": {
+      "HASTED": "가속"
+    },
+    "Enemy.Freeze": {
+      "FROZEN": "빙결"
+    },
+    "Enemy.Fortify": {
+      "FORTIFIED": "요새화"
+    },
+    "GameManager.UpdateHealthText": {
+      "Tower: ": "본탑: "
+    },
+    "GameManager.GameOver": {
+      "single": "한 갈래",
+      "double": "두 갈래",
+      "triple": "세 갈래",
+      "quadruple": "네 갈래",
+      "New ": "",
+      " defense record!\n +": " 방어 신기록!\n +",
+      " bonus xp": " 보너스 경험치",
+      " levels": "웨이브 방어",
+      " xp": " 경험치",
+      "Defended ": ""
+    },
+    "GameManager.EndlessGameOver": {
+      "single": "한 갈래",
+      "double": "두 갈래",
+      "triple": "세 갈래",
+      "quadruple": "네 갈래",
+      "New ": "",
+      " defense record!\n +": " 방어 신기록!\n +",
+      " bonus xp": " 보너스 경험치",
+      " levels": "웨이브 방어",
+      " xp": " 경험치",
+      "Defended ": "",
+      "Survived ": "",
+      " levels!": "웨이브 생존!"
+    },
+    "GameManager.Victory": {
+      "single": "한 갈래",
+      "double": "두 갈래",
+      "triple": "세 갈래",
+      "quadruple": "네 갈래",
+      "New ": "",
+      " defense record!\n +": " 방어 신기록!\n +",
+      " bonus xp": " 보너스 경험치",
+      " levels": "웨이브 방어",
+      " xp": " 경험치",
+      "Defended all ": "총 "
+    },
+    "HauntedHouse.SpawnUI": {
+      "Tax rate: ": "세율: ",
+      "\nof ": "\n과세 기준: ",
+      " (tower health)": " (본탑 최대 체력)",
+      "\nNearby graves: x": "\n주변 무덤: ×",
+      "\nDeath tax due: ": "\n예상 망자세: ",
+      "\nNet tax collected: ": "\n누적 세수: ",
+      "g.": "골드"
+    },
+    "House.SpawnUI": {
+      "This house is protected by ": "이 민가를 지키는 타워: ",
+      " towers.": "기",
+      "\nIts next gift will be ": "\n다음 답례: ",
+      "g.": "골드",
+      "\nNet gold gifted: ": "\n누적 답례: "
+    },
+    "LevelLoader.GetLoadingText": {
+      "Loading...": "게임 로딩 중..."
+    },
+    "ManaBank.SpawnUI": {
+      "This bank currently stores ": "현재 보관 중인 마나: ",
+      " mana. It is generating ": "\n마법과 영리한 투자로 초당 마나 ",
+      " mana/s through sorcery and clever investing.": " 생성"
+    },
+    "ManaSiphon.SpawnUI": {
+      "Currently gathering 1 mana/sec.": "초당 마나 1을 추출합니다."
+    },
+    "Mine.SpawnUI": {
+      "Currently mining. Tower maximum health increased by 1 and a 10% chance to repair damage.": "채굴 중입니다. 본탑 최대 체력이 1 증가하며, 10% 확률로 본탑의 피해를 복구합니다."
+    },
+    "MonsterManualEntry.Start": {
+      "Level: ": "레벨: ",
+      "\nSpeed: ": "\n속도: ",
+      "\nHealth: ": "\n체력: ",
+      "/s": "/초",
+      "\nArmor: ": "\n방어구: ",
+      "\nShield: ": "\n보호막: "
+    },
+    "PlayMenu.Start": {
+      "Current Record\nLevel ": "최고 기록\n웨이브 "
+    },
+    "ResourceManager.UpdateManaHUD": {
+      "%/s\n": "%/초\n",
+      "%/kill": "%/처치"
+    },
+    "ResourceManager.UpdateResourceText": {
+      "Gold: ": "골드: ",
+      "Mana: ": "마나: ",
+      "/s)": "/초)"
+    },
+    "SimpleUI.SetDemolishable": {
+      "Demolish (": "철거 (",
+      "g)": "골드)"
+    },
+    "TowerUI.UpdateText": {
+      "Demolish (": "철거 (",
+      "g)": "골드)",
+      "Level: ": "레벨: ",
+      "Base Damage: ": "기본 피해: ",
+      "Health Multiplier: ": "체력 피해 배율: ",
+      "Armor Multiplier: ": "방어구 피해 배율: ",
+      "Shield Multiplier: ": "보호막 피해 배율: ",
+      "Range: ": "사거리: ",
+      "Fire Rate: ": "공격 속도: ",
+      " RPM": "회/분",
+      "Mana Use: ": "마나 소모: ",
+      "/shot": "/발",
+      "/sec": "/초"
+    },
+    "UniversityUI.Start": {
+      "Demolish (": "철거 (",
+      "g)": "골드)"
+    },
+    "UniversityUI.SetStats": {
+      "Demolish (": "철거 (",
+      "g)": "골드)",
+      "Health Studies: ": "체력 연구: ",
+      "Armor Studies: ": "방어구 연구: ",
+      "Magic Studies: ": "마법 연구: ",
+      "Global Health Damage: +": "전체 체력 피해: +",
+      "Global Armor Damage: +": "전체 방어구 피해: +",
+      "Global Shield Damage: +": "전체 보호막 피해: +"
+    },
+    "SpawnManager.Start": {
+      "Level: ": "웨이브: ",
+      "Score: ": "점수: "
+    },
+    "SpawnManager.StartNextWave": {
+      "Level: ": "웨이브: ",
+      "Endless: ": "무한 웨이브: "
+    },
+    "SpawnManager.EndWave": {
+      "Score: ": "점수: "
+    },
+    "Tower.LevelUpText": {
+      "LEVEL UP!": "레벨 상승!"
+    },
+    "TreeUI.Start": {
+      "Chopping this tree will currently yield ": "지금 이 나무를 베면 ",
+      "g.": "골드를 얻습니다.",
+      "\nAnd, a ": "\n카드 획득 확률: ",
+      "% chance to drop cards.": "%"
+    },
+    "UniBonusUI.UniBonus": {
+      "HD": " 체력 피해",
+      "AD": " 방어구 피해",
+      "SD": " 보호막 피해"
+    },
+    "University.Research": {
+      "New Discoveries!": "새로운 발견!"
+    },
+    "UpgradeButton.UpdateTitleText": {
+      " Unlock ": "카드 ",
+      "\n more cards": "장\n추가 해금 필요",
+      " xp": " 경험치"
+    },
+    "UpgradeManager.Start": {
+      "XP: ": "경험치: ",
+      "Prestige: ": "명성: "
+    },
+    "UpgradeManager.AddXP": {
+      "XP: ": "경험치: "
+    }
+  },
+  "priority": {
+    "Progress": "선두",
+    "NearDeath": "빈사",
+    "MostHealth": "체력 최대",
+    "MostArmor": "방어구 최대",
+    "MostShield": "보호막 최대",
+    "LeastHealth": "체력 최소",
+    "LeastArmor": "방어구 최소",
+    "LeastShield": "보호막 최소",
+    "Fastest": "가장 빠름",
+    "Slowest": "가장 느림",
+    "Marked": "표식 대상"
+  }
+}

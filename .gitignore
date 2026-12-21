@@ -1,0 +1,7 @@
+$Trash/
+__pycache__/
+*.zip
+*.roguetowerkr-original
+patch/*.rtkr.gz
+patch/OFL.txt
+CodexWorkMemory.md
